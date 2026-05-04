@@ -1,0 +1,119 @@
+@font-face {
+  font-family: Montserrat;
+  src: url(https://fonts.google.com/specimen/Montserrat);
+}
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: Montserrat;
+  background-color: hsl(30, 38%, 92%);
+}
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.row {
+  width: 1200px;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.card {
+  width: 60%;
+  height: auto;
+  border-radius: 10px 10px 10px 10px;
+  background-color: rgb(254, 254, 254);
+  display: flex;
+}
+.image {
+  display: flex;
+  border-radius: 10px 0px 0px 10px;
+  overflow: auto;
+}
+.image-perfum {
+  border-radius: 10px 0px 0px 10px;
+  overflow: hidden;
+}
+h3 {
+  margin-left: 20px;
+  color: #6c7289;
+}
+h1 {
+  width: 60%;
+  margin-left: 20px;
+}
+.info {
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem;
+}
+.chanel-info {
+  padding: 5px;
+  margin-left: 20px;
+  width: 85%;
+  color: #6c7289;
+}
+.price {
+  display: flex;
+  align-items: center;
+}
+.newprice {
+  color: #3c8067;
+  font-weight: 800;
+  font-size: 26px;
+  font-family: sans-serif;
+  margin-left: 20px;
+}
+.oldprice {
+  color: gray;
+  margin-left: 10px;
+  position: relative;
+}
+.oldprice::before {
+  content: " ";
+  width: 50px;
+  margin: 8px 0px;
+  border: 0.3px solid rgb(123, 123, 123);
+  position: absolute;
+}
+.button-card {
+  width: 87%;
+  display: flex;
+  align-self: center;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 2px;
+}
+.button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border-style: none;
+  height: 3.7rem;
+  width: 100%;
+  background-color: #3c8067;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+.button:hover {
+  box-shadow: 1px 1px 10px 1px rgb(43, 43, 43);
+  background-color: #1c232b;
+}
+.basket {
+  padding: 10px;
+}
+@media only screen and (max-width: 600px) {
+  .card {
+    flex-direction: column;
+    width: 98%;
+    height: auto;
+    padding: 2%;
+    margin: 10%;
+  }
+}
